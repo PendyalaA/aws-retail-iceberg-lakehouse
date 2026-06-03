@@ -25,3 +25,23 @@ output "rds_security_group_id" {
 output "glue_security_group_id" {
   value = module.vpc.glue_security_group_id
 }
+
+output "rds_endpoint" {
+  value = module.rds.db_endpoint
+}
+
+output "rds_db_name" {
+  value = module.rds.db_name
+}
+
+output "rds_jdbc_url" {
+  value = module.rds.jdbc_url
+}
+
+output "db_secret_name" {
+  value = module.secrets.db_secret_name
+}
+
+output "db_secret_arn" {
+  value = module.secrets.db_secret_arn
+}
